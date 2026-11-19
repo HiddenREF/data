@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.spyproject/
+
+# Other data files
+REF2014/
+REF_panel_members/
