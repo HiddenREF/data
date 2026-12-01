@@ -5,7 +5,7 @@ This repository contains data used in work undertaken by Hidden REF. It includes
 ## Licence
 
 The data in this repository are licensed under the
-]Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) licence.
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE) licence.
 
 Files [REF2021-results.xlsx](https://github.com/HiddenREF/data/blob/main/REF2021/REF2021-results.xlsx) and [REF2021-submissions.xlsx](https://github.com/HiddenREF/data/blob/main/REF2021/REF2021-submissions.xlsx) have been directly copied from [REF2021 website](https://2021.ref.ac.uk).
 Original licence: [CC BY 4.0](LICENSE).
